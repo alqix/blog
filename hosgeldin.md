@@ -1,6 +1,6 @@
 ---
 title: Blog Sayfama Hoş Geldiniz
-date: 2026-12-02
+date: 2026-12-01
 summary: Bu köşede zihnimden geçenleri olduğu gibi, samimi ve sade bir şekilde paylaştığım blog yazılarının ilk notu.
 ---
 

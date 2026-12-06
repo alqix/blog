@@ -1,5 +1,5 @@
 ---
-title: "Kendimize Soramadığımız O Soru: Gerçekten İyi miyiz?"
+title: "Kendine Soramadığın O Soru: Gerçekten iyi miyim?"
 date: 2026-12-06
 tags:
   - insan
